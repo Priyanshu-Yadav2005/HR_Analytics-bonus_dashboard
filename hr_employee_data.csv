@@ -1,0 +1,301 @@
+employee_id,employee_name,department,job_title,city,joining_date,years_of_service,monthly_salary_inr,performance_rating,attendance_pct,active_warnings
+E0001,Employee 001,Marketing,Content Specialist,Delhi,2019-10-06,5,61000,3,95.4,1
+E0002,Employee 002,Marketing,Content Specialist,Bengaluru,2022-06-20,2,55000,4,84.7,1
+E0003,Employee 003,HR,HR Executive,Hyderabad,2018-06-12,6,111000,5,97.1,0
+E0004,Employee 004,Sales,Sales Analyst,Ahmedabad,2020-04-05,4,114000,2,99.7,0
+E0005,Employee 005,Operations,Operations Executive,Nashik,2015-02-11,9,115000,3,99.2,0
+E0006,Employee 006,Finance,Payroll Executive,Ahmedabad,2016-10-23,8,100000,2,100.0,0
+E0007,Employee 007,Finance,Accountant,Ahmedabad,2018-03-17,6,71000,4,93.4,0
+E0008,Employee 008,Operations,Operations Executive,Mumbai,2016-06-10,8,24000,3,92.2,0
+E0009,Employee 009,Marketing,SEO Analyst,Mumbai,2020-12-04,4,70000,3,94.7,0
+E0010,Employee 010,Customer Support,Team Supervisor,Pune,2012-04-07,12,95000,3,91.8,0
+E0011,Employee 011,HR,HR Analyst,Hyderabad,2018-11-16,6,66000,4,100.0,0
+E0012,Employee 012,Customer Support,Senior Support Associate,Delhi,2023-12-24,1,68000,3,99.8,0
+E0013,Employee 013,HR,HR Executive,Delhi,2023-08-23,1,63000,3,84.9,0
+E0014,Employee 014,Operations,Operations Executive,Bengaluru,2023-01-16,1,91000,5,93.3,0
+E0015,Employee 015,Finance,Financial Analyst,Pune,2014-09-26,10,47000,4,96.7,0
+E0016,Employee 016,Operations,Process Analyst,Ahmedabad,2020-07-30,4,92000,2,85.1,0
+E0017,Employee 017,HR,HR Analyst,Bengaluru,2017-08-28,7,63000,2,100.0,0
+E0018,Employee 018,Finance,Payroll Executive,Nashik,2022-09-09,2,54000,2,91.6,0
+E0019,Employee 019,Marketing,SEO Analyst,Ahmedabad,2019-03-09,5,86000,3,88.5,0
+E0020,Employee 020,Finance,Financial Analyst,Ahmedabad,2017-11-25,7,80000,3,92.7,0
+E0021,Employee 021,IT,Software Developer,Delhi,2018-03-03,6,70000,3,89.1,0
+E0022,Employee 022,Marketing,Marketing Executive,Hyderabad,2017-03-13,7,66000,4,99.2,0
+E0023,Employee 023,IT,Data Analyst,Bengaluru,2018-09-17,6,120000,4,96.5,0
+E0024,Employee 024,HR,HR Executive,Hyderabad,2022-12-28,2,90000,3,91.8,0
+E0025,Employee 025,Operations,Operations Executive,Hyderabad,2021-04-19,3,81000,4,90.0,0
+E0026,Employee 026,Marketing,SEO Analyst,Nashik,2023-12-29,1,47000,3,94.7,0
+E0027,Employee 027,Customer Support,Team Supervisor,Mumbai,2023-01-26,1,90000,3,87.9,0
+E0028,Employee 028,Sales,Sales Executive,Ahmedabad,2012-09-22,12,102000,2,94.8,1
+E0029,Employee 029,Customer Support,Support Executive,Ahmedabad,2023-02-04,1,52000,4,90.2,0
+E0030,Employee 030,Finance,Accountant,Pune,2017-04-02,7,118000,4,95.7,1
+E0031,Employee 031,Marketing,SEO Analyst,Bengaluru,2018-03-12,6,93000,3,98.9,0
+E0032,Employee 032,Sales,Sales Analyst,Delhi,2018-12-17,6,119000,4,93.3,0
+E0033,Employee 033,Customer Support,Support Executive,Bengaluru,2018-04-03,6,40000,3,94.5,0
+E0034,Employee 034,Customer Support,Senior Support Associate,Nashik,2022-01-19,2,33000,3,95.5,0
+E0035,Employee 035,Operations,Operations Executive,Ahmedabad,2018-03-17,6,88000,3,98.8,0
+E0036,Employee 036,HR,HR Analyst,Ahmedabad,2016-04-11,8,73000,2,98.3,0
+E0037,Employee 037,IT,Data Analyst,Ahmedabad,2021-07-24,3,92000,4,96.8,0
+E0038,Employee 038,Customer Support,Team Supervisor,Pune,2017-10-09,7,54000,5,96.3,0
+E0039,Employee 039,Customer Support,Support Executive,Nashik,2015-04-23,9,80000,3,88.2,0
+E0040,Employee 040,IT,Software Developer,Nashik,2015-02-13,9,24000,4,83.8,0
+E0041,Employee 041,Finance,Accountant,Mumbai,2022-08-31,2,72000,2,88.2,1
+E0042,Employee 042,HR,HR Executive,Pune,2018-07-23,6,83000,2,100.0,1
+E0043,Employee 043,Operations,Team Lead,Pune,2017-04-15,7,97000,3,94.6,1
+E0044,Employee 044,Finance,Accountant,Pune,2013-09-05,11,56000,2,90.5,0
+E0045,Employee 045,Marketing,SEO Analyst,Bengaluru,2012-11-25,12,58000,5,96.8,0
+E0046,Employee 046,Operations,Operations Executive,Nashik,2018-03-11,6,96000,3,94.5,0
+E0047,Employee 047,Operations,Process Analyst,Bengaluru,2017-01-16,7,57000,4,97.2,0
+E0048,Employee 048,Customer Support,Team Supervisor,Delhi,2017-07-02,7,50000,5,97.5,0
+E0049,Employee 049,IT,IT Support Engineer,Pune,2013-05-16,11,33000,3,89.4,1
+E0050,Employee 050,HR,HR Analyst,Mumbai,2021-05-21,3,85000,4,90.1,1
+E0051,Employee 051,IT,Data Analyst,Bengaluru,2017-01-18,7,53000,3,99.6,0
+E0052,Employee 052,Finance,Accountant,Ahmedabad,2012-06-21,12,65000,3,89.1,0
+E0053,Employee 053,IT,Software Developer,Pune,2016-05-02,8,107000,4,95.2,0
+E0054,Employee 054,Finance,Accountant,Mumbai,2016-08-25,8,44000,1,91.1,0
+E0055,Employee 055,Customer Support,Team Supervisor,Nashik,2016-02-25,8,61000,2,96.1,0
+E0056,Employee 056,Marketing,Content Specialist,Mumbai,2017-12-17,7,96000,3,98.0,0
+E0057,Employee 057,Operations,Operations Executive,Nashik,2015-01-09,9,33000,4,90.9,0
+E0058,Employee 058,HR,HR Executive,Nashik,2016-11-09,8,88000,4,99.9,1
+E0059,Employee 059,HR,HR Executive,Mumbai,2018-06-30,6,87000,3,90.4,0
+E0060,Employee 060,Marketing,Marketing Executive,Hyderabad,2022-06-21,2,43000,4,90.1,0
+E0061,Employee 061,Marketing,Content Specialist,Bengaluru,2023-01-21,1,38000,5,92.8,0
+E0062,Employee 062,IT,Data Analyst,Mumbai,2015-01-22,9,30000,4,94.6,0
+E0063,Employee 063,Marketing,Content Specialist,Nashik,2022-07-28,2,52000,2,90.1,0
+E0064,Employee 064,HR,HR Executive,Delhi,2015-06-22,9,35000,4,79.2,0
+E0065,Employee 065,Finance,Accountant,Ahmedabad,2018-05-13,6,65000,2,90.0,0
+E0066,Employee 066,Finance,Payroll Executive,Ahmedabad,2013-11-03,11,101000,2,95.4,0
+E0067,Employee 067,Marketing,SEO Analyst,Delhi,2021-01-21,3,33000,4,96.6,0
+E0068,Employee 068,Sales,Sales Executive,Mumbai,2014-06-04,10,61000,5,94.4,0
+E0069,Employee 069,Customer Support,Team Supervisor,Nashik,2023-06-05,1,76000,4,100.0,0
+E0070,Employee 070,Marketing,Content Specialist,Pune,2015-10-30,9,101000,3,97.1,0
+E0071,Employee 071,Customer Support,Support Executive,Hyderabad,2020-07-25,4,84000,3,89.8,0
+E0072,Employee 072,Sales,Account Manager,Ahmedabad,2015-05-26,9,80000,4,94.0,0
+E0073,Employee 073,Finance,Financial Analyst,Mumbai,2020-12-31,4,55000,4,96.0,1
+E0074,Employee 074,HR,HR Executive,Hyderabad,2018-01-07,6,73000,5,97.4,1
+E0075,Employee 075,Marketing,Content Specialist,Hyderabad,2023-07-21,1,93000,4,97.9,0
+E0076,Employee 076,HR,HR Analyst,Delhi,2013-03-11,11,69000,4,96.8,1
+E0077,Employee 077,HR,HR Executive,Mumbai,2019-11-08,5,81000,4,91.3,0
+E0078,Employee 078,IT,Software Developer,Pune,2021-12-30,3,99000,3,100.0,0
+E0079,Employee 079,Finance,Accountant,Pune,2012-09-28,12,59000,3,100.0,0
+E0080,Employee 080,Operations,Process Analyst,Delhi,2016-09-12,8,84000,1,94.3,0
+E0081,Employee 081,HR,HR Executive,Mumbai,2012-11-20,12,84000,3,91.9,1
+E0082,Employee 082,IT,Data Analyst,Nashik,2019-03-12,5,90000,4,98.0,0
+E0083,Employee 083,Finance,Payroll Executive,Pune,2017-10-13,7,58000,3,94.3,0
+E0084,Employee 084,IT,Data Analyst,Ahmedabad,2018-09-29,6,29000,2,88.8,0
+E0085,Employee 085,HR,HR Analyst,Mumbai,2015-02-28,9,97000,3,98.7,0
+E0086,Employee 086,Finance,Financial Analyst,Bengaluru,2023-05-12,1,107000,5,93.4,0
+E0087,Employee 087,HR,HR Executive,Mumbai,2016-12-21,8,31000,4,100.0,0
+E0088,Employee 088,Marketing,Marketing Executive,Ahmedabad,2014-12-18,10,107000,3,77.0,0
+E0089,Employee 089,HR,Recruiter,Bengaluru,2018-07-13,6,44000,3,100.0,1
+E0090,Employee 090,IT,Data Analyst,Pune,2019-01-07,5,104000,4,91.1,0
+E0091,Employee 091,IT,IT Support Engineer,Nashik,2017-05-11,7,63000,4,89.1,1
+E0092,Employee 092,Operations,Operations Executive,Mumbai,2015-07-21,9,41000,2,96.3,0
+E0093,Employee 093,Operations,Team Lead,Pune,2022-11-05,2,99000,5,100.0,0
+E0094,Employee 094,Sales,Account Manager,Pune,2018-05-05,6,100000,4,88.0,0
+E0095,Employee 095,Customer Support,Senior Support Associate,Mumbai,2016-09-10,8,101000,3,99.0,1
+E0096,Employee 096,Customer Support,Team Supervisor,Mumbai,2015-04-11,9,48000,3,99.7,1
+E0097,Employee 097,Finance,Accountant,Nashik,2016-04-06,8,61000,4,96.8,0
+E0098,Employee 098,Finance,Accountant,Delhi,2018-08-15,6,57000,3,90.9,1
+E0099,Employee 099,Customer Support,Team Supervisor,Ahmedabad,2016-12-30,8,110000,3,92.9,0
+E0100,Employee 100,IT,IT Support Engineer,Mumbai,2013-02-06,11,51000,3,100.0,0
+E0101,Employee 101,Finance,Financial Analyst,Hyderabad,2014-07-03,10,105000,3,93.2,0
+E0102,Employee 102,HR,Recruiter,Mumbai,2012-12-23,12,55000,4,95.4,0
+E0103,Employee 103,Customer Support,Team Supervisor,Ahmedabad,2023-07-09,1,117000,3,96.9,0
+E0104,Employee 104,IT,IT Support Engineer,Nashik,2014-08-18,10,57000,4,98.7,0
+E0105,Employee 105,Marketing,Marketing Executive,Delhi,2023-06-29,1,104000,5,100.0,0
+E0106,Employee 106,Marketing,Marketing Executive,Ahmedabad,2015-05-21,9,110000,4,100.0,1
+E0107,Employee 107,HR,HR Executive,Nashik,2014-12-18,10,71000,4,92.7,0
+E0108,Employee 108,Marketing,Marketing Executive,Nashik,2019-04-16,5,51000,4,88.2,0
+E0109,Employee 109,Finance,Financial Analyst,Delhi,2012-03-17,12,116000,2,96.7,1
+E0110,Employee 110,Marketing,Marketing Executive,Nashik,2017-02-22,7,51000,4,87.0,0
+E0111,Employee 111,Sales,Account Manager,Mumbai,2021-02-04,3,102000,4,88.7,0
+E0112,Employee 112,IT,IT Support Engineer,Nashik,2020-06-27,4,53000,2,91.8,0
+E0113,Employee 113,Finance,Payroll Executive,Delhi,2022-05-16,2,92000,5,88.2,1
+E0114,Employee 114,Operations,Process Analyst,Delhi,2022-04-26,2,66000,4,90.9,0
+E0115,Employee 115,Marketing,Marketing Executive,Mumbai,2017-12-19,7,102000,1,97.0,0
+E0116,Employee 116,HR,HR Executive,Bengaluru,2020-03-04,4,97000,3,97.1,0
+E0117,Employee 117,Operations,Operations Executive,Nashik,2022-09-14,2,109000,4,96.5,1
+E0118,Employee 118,IT,Software Developer,Mumbai,2013-08-01,11,89000,3,90.6,0
+E0119,Employee 119,Operations,Process Analyst,Hyderabad,2019-06-02,5,76000,3,100.0,0
+E0120,Employee 120,IT,Data Analyst,Bengaluru,2012-08-05,12,54000,5,98.5,1
+E0121,Employee 121,HR,HR Executive,Nashik,2014-07-15,10,93000,3,83.5,0
+E0122,Employee 122,Customer Support,Senior Support Associate,Bengaluru,2018-01-22,6,69000,1,92.7,0
+E0123,Employee 123,HR,HR Executive,Hyderabad,2017-09-14,7,44000,3,99.1,0
+E0124,Employee 124,HR,HR Analyst,Ahmedabad,2017-07-20,7,44000,4,92.4,0
+E0125,Employee 125,Finance,Accountant,Mumbai,2020-09-14,4,111000,5,99.4,0
+E0126,Employee 126,Customer Support,Support Executive,Pune,2018-12-03,6,111000,4,94.2,0
+E0127,Employee 127,Marketing,SEO Analyst,Hyderabad,2019-07-11,5,51000,3,100.0,0
+E0128,Employee 128,Operations,Process Analyst,Nashik,2012-06-03,12,34000,4,93.1,0
+E0129,Employee 129,IT,Software Developer,Pune,2021-12-16,3,79000,3,89.8,0
+E0130,Employee 130,Customer Support,Senior Support Associate,Hyderabad,2023-11-30,1,97000,3,94.4,1
+E0131,Employee 131,Customer Support,Senior Support Associate,Nashik,2021-06-28,3,101000,3,90.6,0
+E0132,Employee 132,Sales,Sales Analyst,Nashik,2016-12-22,8,46000,1,92.4,0
+E0133,Employee 133,IT,Data Analyst,Bengaluru,2022-12-02,2,88000,2,90.9,0
+E0134,Employee 134,Customer Support,Support Executive,Delhi,2023-12-21,1,53000,4,88.7,0
+E0135,Employee 135,Sales,Sales Analyst,Pune,2014-07-13,10,35000,5,99.3,0
+E0136,Employee 136,HR,HR Analyst,Pune,2012-05-04,12,31000,4,94.0,0
+E0137,Employee 137,IT,IT Support Engineer,Delhi,2017-12-06,7,89000,5,95.1,0
+E0138,Employee 138,HR,HR Analyst,Ahmedabad,2018-04-28,6,97000,4,85.5,0
+E0139,Employee 139,Marketing,SEO Analyst,Pune,2020-08-29,4,51000,4,100.0,0
+E0140,Employee 140,IT,Software Developer,Delhi,2016-01-14,8,110000,3,84.2,0
+E0141,Employee 141,Finance,Accountant,Delhi,2013-08-08,11,58000,3,92.8,0
+E0142,Employee 142,Sales,Sales Executive,Ahmedabad,2021-06-07,3,26000,3,94.2,1
+E0143,Employee 143,IT,Data Analyst,Delhi,2021-07-29,3,31000,5,85.4,0
+E0144,Employee 144,Operations,Process Analyst,Nashik,2023-03-14,1,57000,5,100.0,2
+E0145,Employee 145,Marketing,Marketing Executive,Hyderabad,2012-11-25,12,89000,3,90.7,0
+E0146,Employee 146,Marketing,SEO Analyst,Bengaluru,2019-02-03,5,69000,5,91.1,1
+E0147,Employee 147,Finance,Financial Analyst,Mumbai,2020-05-02,4,29000,3,94.9,0
+E0148,Employee 148,Sales,Sales Executive,Mumbai,2015-08-01,9,107000,3,98.0,0
+E0149,Employee 149,Marketing,SEO Analyst,Nashik,2020-04-09,4,91000,3,96.7,0
+E0150,Employee 150,HR,HR Analyst,Mumbai,2018-04-01,6,106000,1,89.9,1
+E0151,Employee 151,Customer Support,Support Executive,Nashik,2017-11-01,7,62000,5,94.7,0
+E0152,Employee 152,Operations,Operations Executive,Pune,2020-07-24,4,88000,5,93.5,0
+E0153,Employee 153,HR,HR Executive,Delhi,2022-07-13,2,34000,5,98.7,1
+E0154,Employee 154,IT,IT Support Engineer,Pune,2019-09-23,5,111000,3,99.9,0
+E0155,Employee 155,Finance,Financial Analyst,Bengaluru,2014-01-04,11,74000,4,94.1,0
+E0156,Employee 156,Customer Support,Support Executive,Ahmedabad,2019-04-24,5,75000,4,95.5,1
+E0157,Employee 157,Finance,Accountant,Delhi,2018-08-29,6,62000,3,98.8,1
+E0158,Employee 158,Customer Support,Senior Support Associate,Bengaluru,2014-06-04,10,35000,4,94.0,0
+E0159,Employee 159,HR,Recruiter,Pune,2020-09-06,4,74000,4,95.1,0
+E0160,Employee 160,Marketing,Marketing Executive,Delhi,2014-06-03,10,97000,5,100.0,0
+E0161,Employee 161,HR,Recruiter,Delhi,2013-12-06,11,49000,3,94.7,0
+E0162,Employee 162,HR,Recruiter,Pune,2019-03-19,5,60000,4,95.5,0
+E0163,Employee 163,Finance,Financial Analyst,Ahmedabad,2023-05-17,1,73000,5,90.8,0
+E0164,Employee 164,IT,Software Developer,Nashik,2018-09-24,6,79000,3,92.0,0
+E0165,Employee 165,Customer Support,Senior Support Associate,Ahmedabad,2017-12-24,7,62000,4,94.2,1
+E0166,Employee 166,IT,Software Developer,Ahmedabad,2013-09-27,11,69000,3,98.7,1
+E0167,Employee 167,Customer Support,Team Supervisor,Delhi,2014-01-11,10,61000,4,87.1,0
+E0168,Employee 168,IT,Software Developer,Nashik,2017-08-08,7,104000,4,92.4,1
+E0169,Employee 169,Sales,Account Manager,Nashik,2012-08-31,12,33000,1,96.0,0
+E0170,Employee 170,HR,HR Executive,Mumbai,2016-11-30,8,108000,4,97.7,0
+E0171,Employee 171,Sales,Sales Analyst,Bengaluru,2018-11-18,6,83000,2,94.8,0
+E0172,Employee 172,HR,Recruiter,Bengaluru,2014-08-15,10,94000,3,90.9,0
+E0173,Employee 173,Sales,Account Manager,Mumbai,2019-08-21,5,77000,4,97.4,0
+E0174,Employee 174,Sales,Sales Executive,Pune,2019-04-20,5,90000,4,94.9,1
+E0175,Employee 175,Finance,Accountant,Hyderabad,2023-01-26,1,24000,3,96.3,0
+E0176,Employee 176,IT,IT Support Engineer,Ahmedabad,2015-07-08,9,99000,3,90.4,0
+E0177,Employee 177,Marketing,SEO Analyst,Pune,2016-07-20,8,64000,5,95.1,0
+E0178,Employee 178,HR,HR Analyst,Delhi,2012-04-29,12,76000,1,92.9,0
+E0179,Employee 179,Customer Support,Team Supervisor,Pune,2019-05-19,5,58000,5,92.0,1
+E0180,Employee 180,Finance,Financial Analyst,Hyderabad,2018-09-18,6,34000,3,88.0,0
+E0181,Employee 181,IT,Data Analyst,Mumbai,2014-02-25,10,99000,3,87.9,0
+E0182,Employee 182,Customer Support,Support Executive,Hyderabad,2020-04-26,4,30000,4,85.7,0
+E0183,Employee 183,Operations,Team Lead,Bengaluru,2022-06-27,2,24000,5,100.0,0
+E0184,Employee 184,Marketing,Marketing Executive,Bengaluru,2021-08-01,3,106000,5,90.9,0
+E0185,Employee 185,Finance,Financial Analyst,Delhi,2012-03-22,12,84000,3,100.0,0
+E0186,Employee 186,Finance,Accountant,Bengaluru,2022-09-03,2,108000,4,84.5,0
+E0187,Employee 187,IT,IT Support Engineer,Hyderabad,2015-06-03,9,115000,4,92.8,0
+E0188,Employee 188,Customer Support,Support Executive,Nashik,2023-05-19,1,103000,3,100.0,0
+E0189,Employee 189,IT,Software Developer,Hyderabad,2022-11-08,2,27000,3,87.6,0
+E0190,Employee 190,Finance,Financial Analyst,Ahmedabad,2023-08-26,1,73000,5,87.8,0
+E0191,Employee 191,IT,Software Developer,Ahmedabad,2012-03-15,12,93000,3,95.7,0
+E0192,Employee 192,Sales,Sales Executive,Bengaluru,2022-10-05,2,81000,2,96.6,1
+E0193,Employee 193,Finance,Payroll Executive,Delhi,2023-06-04,1,29000,3,94.3,0
+E0194,Employee 194,Operations,Process Analyst,Ahmedabad,2013-03-10,11,94000,4,89.9,1
+E0195,Employee 195,Marketing,SEO Analyst,Ahmedabad,2013-05-06,11,114000,3,93.3,0
+E0196,Employee 196,Sales,Account Manager,Mumbai,2015-09-19,9,119000,3,100.0,0
+E0197,Employee 197,Finance,Accountant,Delhi,2021-09-11,3,70000,4,99.7,0
+E0198,Employee 198,Marketing,Marketing Executive,Bengaluru,2013-01-26,11,28000,3,94.4,0
+E0199,Employee 199,Marketing,SEO Analyst,Bengaluru,2022-01-17,2,64000,3,89.7,0
+E0200,Employee 200,Customer Support,Team Supervisor,Bengaluru,2022-03-20,2,25000,3,92.1,0
+E0201,Employee 201,IT,IT Support Engineer,Ahmedabad,2022-05-11,2,43000,4,100.0,0
+E0202,Employee 202,Operations,Team Lead,Mumbai,2019-10-16,5,104000,3,99.5,0
+E0203,Employee 203,HR,Recruiter,Bengaluru,2016-04-06,8,101000,5,86.0,0
+E0204,Employee 204,Customer Support,Support Executive,Delhi,2013-04-01,11,109000,5,89.9,0
+E0205,Employee 205,Marketing,Content Specialist,Delhi,2018-06-19,6,54000,5,96.8,0
+E0206,Employee 206,Customer Support,Team Supervisor,Pune,2012-03-07,12,52000,5,100.0,0
+E0207,Employee 207,Sales,Account Manager,Pune,2015-03-12,9,83000,3,86.3,0
+E0208,Employee 208,Customer Support,Support Executive,Bengaluru,2021-06-22,3,79000,4,94.4,0
+E0209,Employee 209,HR,Recruiter,Nashik,2015-10-09,9,98000,3,100.0,0
+E0210,Employee 210,Marketing,SEO Analyst,Ahmedabad,2021-06-01,3,58000,3,99.7,0
+E0211,Employee 211,Operations,Operations Executive,Bengaluru,2017-10-17,7,88000,3,86.8,2
+E0212,Employee 212,Customer Support,Team Supervisor,Delhi,2021-04-19,3,41000,3,90.6,1
+E0213,Employee 213,Sales,Sales Analyst,Nashik,2018-01-25,6,120000,3,96.3,1
+E0214,Employee 214,Operations,Team Lead,Hyderabad,2015-10-06,9,114000,3,91.2,0
+E0215,Employee 215,IT,Data Analyst,Delhi,2019-04-30,5,46000,1,97.1,0
+E0216,Employee 216,HR,Recruiter,Hyderabad,2022-11-04,2,99000,5,93.9,0
+E0217,Employee 217,Operations,Process Analyst,Nashik,2016-11-18,8,117000,2,100.0,0
+E0218,Employee 218,Marketing,Content Specialist,Ahmedabad,2016-07-03,8,31000,3,85.7,0
+E0219,Employee 219,HR,Recruiter,Delhi,2018-10-29,6,109000,5,92.3,0
+E0220,Employee 220,Customer Support,Support Executive,Nashik,2018-09-15,6,51000,4,100.0,1
+E0221,Employee 221,Operations,Operations Executive,Hyderabad,2012-09-28,12,65000,1,88.4,0
+E0222,Employee 222,Operations,Operations Executive,Ahmedabad,2018-07-03,6,90000,3,97.2,0
+E0223,Employee 223,HR,HR Analyst,Hyderabad,2018-06-23,6,87000,3,90.4,0
+E0224,Employee 224,HR,HR Executive,Hyderabad,2012-08-31,12,86000,5,91.6,0
+E0225,Employee 225,Sales,Account Manager,Hyderabad,2017-11-25,7,37000,4,100.0,0
+E0226,Employee 226,Sales,Sales Analyst,Pune,2017-04-06,7,31000,5,98.8,0
+E0227,Employee 227,HR,Recruiter,Pune,2019-12-30,5,42000,3,99.1,0
+E0228,Employee 228,IT,Data Analyst,Hyderabad,2023-01-05,1,68000,3,87.5,0
+E0229,Employee 229,Customer Support,Support Executive,Delhi,2023-08-07,1,94000,3,95.7,0
+E0230,Employee 230,IT,Software Developer,Delhi,2013-01-12,11,101000,4,95.3,0
+E0231,Employee 231,Finance,Accountant,Ahmedabad,2012-02-27,12,119000,3,99.0,0
+E0232,Employee 232,Sales,Account Manager,Nashik,2012-07-29,12,107000,4,100.0,1
+E0233,Employee 233,Finance,Accountant,Delhi,2014-07-08,10,43000,5,82.9,0
+E0234,Employee 234,Marketing,Content Specialist,Delhi,2015-09-26,9,86000,4,92.4,0
+E0235,Employee 235,Operations,Team Lead,Bengaluru,2016-07-04,8,67000,1,94.6,0
+E0236,Employee 236,Marketing,Marketing Executive,Hyderabad,2020-01-23,4,91000,4,96.5,0
+E0237,Employee 237,Customer Support,Team Supervisor,Mumbai,2019-02-15,5,34000,3,91.4,0
+E0238,Employee 238,IT,Data Analyst,Delhi,2014-10-31,10,38000,3,91.0,0
+E0239,Employee 239,Customer Support,Team Supervisor,Mumbai,2020-03-10,4,60000,4,94.0,2
+E0240,Employee 240,HR,HR Executive,Hyderabad,2013-04-29,11,75000,3,96.0,0
+E0241,Employee 241,Finance,Accountant,Bengaluru,2023-12-10,1,109000,1,100.0,0
+E0242,Employee 242,Finance,Payroll Executive,Delhi,2017-12-14,7,59000,5,91.3,0
+E0243,Employee 243,Operations,Team Lead,Ahmedabad,2021-09-02,3,114000,3,95.9,0
+E0244,Employee 244,IT,Software Developer,Delhi,2021-09-13,3,73000,3,90.4,0
+E0245,Employee 245,Customer Support,Team Supervisor,Nashik,2017-03-30,7,83000,3,100.0,0
+E0246,Employee 246,IT,Software Developer,Mumbai,2014-03-16,10,114000,1,90.2,0
+E0247,Employee 247,Customer Support,Support Executive,Pune,2021-01-24,3,93000,4,95.1,0
+E0248,Employee 248,Sales,Sales Executive,Mumbai,2014-12-03,10,118000,4,100.0,0
+E0249,Employee 249,HR,HR Executive,Bengaluru,2022-08-30,2,70000,2,88.7,0
+E0250,Employee 250,IT,IT Support Engineer,Mumbai,2021-04-29,3,92000,4,87.9,0
+E0251,Employee 251,HR,Recruiter,Delhi,2021-05-06,3,83000,4,97.2,1
+E0252,Employee 252,Sales,Account Manager,Mumbai,2016-01-11,8,53000,3,90.8,0
+E0253,Employee 253,Operations,Process Analyst,Mumbai,2016-06-23,8,118000,3,100.0,0
+E0254,Employee 254,HR,Recruiter,Delhi,2012-04-29,12,42000,5,90.3,0
+E0255,Employee 255,Marketing,Content Specialist,Nashik,2016-11-03,8,97000,3,89.0,0
+E0256,Employee 256,Customer Support,Senior Support Associate,Mumbai,2017-12-01,7,47000,2,89.0,0
+E0257,Employee 257,Finance,Accountant,Nashik,2014-04-05,10,102000,3,94.3,0
+E0258,Employee 258,Finance,Accountant,Hyderabad,2013-03-11,11,75000,3,83.5,0
+E0259,Employee 259,Customer Support,Team Supervisor,Delhi,2021-04-09,3,39000,5,95.0,0
+E0260,Employee 260,HR,HR Executive,Delhi,2017-08-02,7,109000,3,95.9,0
+E0261,Employee 261,Sales,Sales Analyst,Delhi,2017-10-16,7,56000,5,85.2,0
+E0262,Employee 262,Marketing,Marketing Executive,Hyderabad,2015-07-20,9,47000,4,91.6,0
+E0263,Employee 263,Customer Support,Team Supervisor,Nashik,2023-07-30,1,84000,4,91.5,0
+E0264,Employee 264,IT,IT Support Engineer,Pune,2023-08-26,1,59000,5,100.0,1
+E0265,Employee 265,Sales,Sales Executive,Hyderabad,2017-08-07,7,70000,3,94.3,0
+E0266,Employee 266,Customer Support,Team Supervisor,Nashik,2019-06-19,5,62000,4,93.8,0
+E0267,Employee 267,Operations,Operations Executive,Nashik,2013-02-20,11,105000,4,91.3,0
+E0268,Employee 268,Sales,Sales Analyst,Ahmedabad,2019-10-05,5,30000,3,99.4,0
+E0269,Employee 269,Operations,Operations Executive,Hyderabad,2018-05-06,6,24000,2,98.2,0
+E0270,Employee 270,Sales,Sales Analyst,Mumbai,2022-01-15,2,27000,3,86.6,0
+E0271,Employee 271,IT,IT Support Engineer,Delhi,2014-02-07,10,81000,4,97.7,0
+E0272,Employee 272,Customer Support,Support Executive,Pune,2013-05-03,11,32000,3,99.0,1
+E0273,Employee 273,HR,HR Executive,Nashik,2022-09-06,2,38000,3,95.1,0
+E0274,Employee 274,Finance,Accountant,Delhi,2015-12-12,9,48000,4,98.9,0
+E0275,Employee 275,Operations,Process Analyst,Bengaluru,2021-04-03,3,27000,4,97.7,1
+E0276,Employee 276,Marketing,SEO Analyst,Pune,2022-03-10,2,113000,3,86.3,0
+E0277,Employee 277,Finance,Financial Analyst,Mumbai,2014-06-22,10,117000,4,90.9,0
+E0278,Employee 278,Marketing,Marketing Executive,Pune,2023-01-04,1,97000,3,95.0,0
+E0279,Employee 279,IT,Software Developer,Mumbai,2022-09-11,2,57000,3,93.1,0
+E0280,Employee 280,Customer Support,Senior Support Associate,Delhi,2017-12-15,7,31000,3,89.7,0
+E0281,Employee 281,Operations,Process Analyst,Pune,2018-08-16,6,35000,2,87.8,0
+E0282,Employee 282,Finance,Accountant,Hyderabad,2018-05-28,6,47000,3,87.5,0
+E0283,Employee 283,Marketing,SEO Analyst,Nashik,2022-03-27,2,41000,3,84.0,0
+E0284,Employee 284,Marketing,Marketing Executive,Bengaluru,2014-11-29,10,37000,3,93.6,0
+E0285,Employee 285,Operations,Process Analyst,Delhi,2013-08-19,11,37000,4,92.6,0
+E0286,Employee 286,Sales,Sales Analyst,Pune,2015-03-09,9,93000,4,87.2,0
+E0287,Employee 287,Sales,Sales Executive,Delhi,2020-02-13,4,83000,4,96.9,0
+E0288,Employee 288,Operations,Process Analyst,Delhi,2020-08-14,4,27000,3,89.1,1
+E0289,Employee 289,Customer Support,Support Executive,Delhi,2015-10-17,9,29000,3,85.8,0
+E0290,Employee 290,HR,HR Executive,Pune,2019-06-14,5,44000,4,87.6,0
+E0291,Employee 291,Sales,Sales Executive,Ahmedabad,2014-04-30,10,38000,5,88.7,0
+E0292,Employee 292,Finance,Payroll Executive,Hyderabad,2022-03-25,2,107000,4,95.4,0
+E0293,Employee 293,IT,IT Support Engineer,Delhi,2023-09-26,1,100000,3,89.9,0
+E0294,Employee 294,Operations,Process Analyst,Bengaluru,2012-04-24,12,29000,3,95.6,1
+E0295,Employee 295,Marketing,Marketing Executive,Mumbai,2014-09-04,10,81000,4,93.4,1
+E0296,Employee 296,Operations,Process Analyst,Nashik,2019-04-27,5,118000,4,100.0,0
+E0297,Employee 297,Sales,Sales Analyst,Bengaluru,2012-08-07,12,91000,5,93.4,0
+E0298,Employee 298,Marketing,Content Specialist,Pune,2018-07-26,6,89000,4,90.2,0
+E0299,Employee 299,Customer Support,Senior Support Associate,Delhi,2018-10-13,6,117000,5,80.2,0
+E0300,Employee 300,HR,Recruiter,Delhi,2017-03-16,7,42000,5,93.2,0
